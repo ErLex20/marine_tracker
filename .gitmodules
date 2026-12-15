@@ -1,0 +1,3 @@
+[submodule "tools/maritime-tracker-timing"]
+	path = tools/maritime-tracker-timing
+	url = git@github.com:JalehFar/maritime-tracker-timing.git
